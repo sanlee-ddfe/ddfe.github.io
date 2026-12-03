@@ -44,12 +44,12 @@ permalink: /team/current-members/
           {% if m.email %}<div class="contact">Contact: <a href="mailto:{{ m.email }}">Email</a></div>{% endif %}
           {% if m.scholar %}<div class="contact">Google scholar: <a href="{{ m.scholar }}">Link</a></div>{% endif %}
         </div>
-        {% include member-pubs.html name=m.name %}
+        {% include member-pubs.html name=m.name links=false %}
       </div>
       {% endfor %}
     </div>
     {% else %}
-    <div class="member-grid">
+    <div class="member-grid small">
       {% for m in g.members %}
       <div class="member">
         <img src="{{ m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy">

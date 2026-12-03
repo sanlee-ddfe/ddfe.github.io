@@ -182,7 +182,15 @@ h3 { font-size: 1.15rem; margin: 0 0 .4rem; }
 .member .name { font-weight: 700; color: var(--heading); }
 .member .name-ko { color: var(--muted); }
 .member .contact { font-size: .9rem; }
-@media (max-width: 600px) { .member-grid { grid-template-columns: repeat(2, 1fr); gap: 20px 16px; } }
+.member-grid.small { grid-template-columns: repeat(auto-fill, 150px); gap: 28px 32px; }
+.member-grid.small .name { font-size: .95rem; line-height: 1.35; }
+.member-grid.small .name-ko { font-size: .9rem; }
+@media (max-width: 600px) {
+  .member-grid { grid-template-columns: repeat(2, 1fr); gap: 20px 16px; }
+  .member-grid.small { grid-template-columns: repeat(3, 1fr); gap: 18px 12px; }
+  .member-grid.small .name { font-size: .85rem; }
+  .member-grid.small .name-ko { font-size: .8rem; }
+}
 
 /* PhD / Master students: photo + paper list (built from publications.md) */
 .member-rows { display: grid; gap: 20px; }
