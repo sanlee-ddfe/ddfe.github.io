@@ -45,12 +45,6 @@ permalink: /team/current-members/
           <div class="name">{{ m.name }}</div>
           {% if m.name_ko %}<div class="name-ko">{{ m.name_ko }}</div>{% endif %}
           {% if m.email %}<div class="contact">Contact: <a href="mailto:{{ m.email }}">Email</a></div>{% endif %}
-          {% if jn > 0 or pn > 0 %}
-          <div class="pub-count">
-            {% if jn > 0 %}<span><strong>{{ jn }}</strong> journal paper{% if jn > 1 %}s{% endif %}</span>{% endif %}
-            {% if pn > 0 %}<span><strong>{{ pn }}</strong> preprint{% if pn > 1 %}s{% endif %}</span>{% endif %}
-          </div>
-          {% endif %}
         </div>
         {% if jn > 0 or pn > 0 %}
         <div class="member-pubs">

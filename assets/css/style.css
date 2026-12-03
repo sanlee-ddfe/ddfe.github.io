@@ -192,9 +192,6 @@ h3 { font-size: 1.15rem; margin: 0 0 .4rem; }
 .member-info .name { font-weight: 700; color: var(--heading); font-size: 1.15rem; }
 .member-info .name-ko { color: var(--muted); }
 .member-info .contact { font-size: .9rem; }
-.pub-count { display: flex; flex-wrap: wrap; gap: 8px; margin-top: .7rem; }
-.pub-count span { padding: 2px 10px; border: 1px solid var(--accent); color: var(--heading); font-size: .85rem; }
-.pub-count strong { color: var(--accent); font-size: 1rem; }
 .member-pubs { grid-area: pubs; margin-top: .9rem; font-size: .88rem; line-height: 1.5; }
 .member-pubs ol { margin: 0; padding-left: 1.3rem; }
 .member-pubs li { margin-bottom: .45rem; }
