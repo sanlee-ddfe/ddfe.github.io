@@ -197,13 +197,13 @@ h3 { font-size: 1.15rem; margin: 0 0 .4rem; }
 .member-pubs ol { margin: 0; padding-left: 1.3rem; }
 .member-pubs li { margin-bottom: .45rem; }
 .member-pubs li::marker { color: var(--muted); }
-.member-pubs-label { margin: .8rem 0 .3rem; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
+.member-pubs .member-pubs-label { margin: .8rem 0 .3rem; font-size: .75rem; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 @media (max-width: 600px) {
   .member-row { grid-template-columns: 96px 1fr; grid-template-areas: "photo info" "pubs pubs"; grid-template-rows: auto auto; column-gap: 16px; padding: 16px; }
   .member-pubs { font-size: .85rem; }
 }
 
-.alumni-block { margin-bottom: 1.4rem; }
+.alumni-block { margin-bottom: 20px; padding: 22px; background: var(--surface); border: 1px solid var(--line); border-left: 3px solid var(--accent); }
 .alumni-block .name { font-weight: 700; color: var(--heading); font-size: 1.05rem; }
 .alumni-block p { margin: .1rem 0; }
 .alumni-list { columns: 2; column-gap: 40px; padding-left: 1.2rem; }

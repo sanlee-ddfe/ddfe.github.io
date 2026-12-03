@@ -3,7 +3,17 @@ layout: default
 title: Alumni
 permalink: /team/alumni/
 ---
+{% comment %}
+  In the site root (not team/) so it can read publications.md with include_relative.
+  Paper lists: _includes/member-pubs.html (lines of publications.md with the name in bold).
+{% endcomment %}
 {% assign a = site.data.alumni %}
+{% capture pubs_raw %}{% include_relative publications.md %}{% endcapture %}
+{% capture nl %}
+{% endcapture %}
+{% assign pub_parts = pubs_raw | split: '## Preprints' %}
+{% assign journal_lines = pub_parts[0] | split: nl %}
+{% assign preprint_lines = pub_parts[1] | split: nl %}
 <section class="content">
   <div class="container">
     <h2 class="group-title">Postdoctoral Researchers</h2>
@@ -13,6 +23,7 @@ permalink: /team/alumni/
       <p>{{ p.period }}</p>
       {% if p.scholar %}<p>Google scholar: <a href="{{ p.scholar }}">Link</a></p>{% endif %}
       {% if p.current %}<p>Currently {{ p.current }}</p>{% endif %}
+      {% include member-pubs.html name=p.name %}
     </div>
     {% endfor %}
 
@@ -23,6 +34,7 @@ permalink: /team/alumni/
       <p>{{ p.period }}{% if p.degree %} · Degree: {{ p.degree }}{% endif %}</p>
       {% if p.scholar %}<p>Google scholar: <a href="{{ p.scholar }}">Link</a></p>{% endif %}
       {% if p.current %}<p>Currently {{ p.current }}</p>{% endif %}
+      {% include member-pubs.html name=p.name %}
     </div>
     {% endfor %}
 

@@ -5,8 +5,8 @@ permalink: /team/current-members/
 ---
 {% comment %}
   This page lives in the site root (not team/) so it can read publications.md with
-  include_relative. Each student's paper list is built from the lines of publications.md
-  that contain the student's name in bold, e.g. **Jiwon Kang**.
+  include_relative. Each student's paper list (_includes/member-pubs.html) is built from
+  the lines of publications.md that contain the student's name in bold, e.g. **Jiwon Kang**.
 {% endcomment %}
 {% assign pi = site.data.members.pi %}
 {% capture pubs_raw %}{% include_relative publications.md %}{% endcapture %}
@@ -35,10 +35,6 @@ permalink: /team/current-members/
     {% if g.papers %}
     <div class="member-rows">
       {% for m in g.members %}
-      {% assign key = '**' | append: m.name | append: '**' %}
-      {% assign jn = 0 %}{% assign pn = 0 %}
-      {% capture jlist %}{% for l in journal_lines %}{% assign t = l | strip %}{% assign head = t | slice: 0, 3 %}{% if head == '1. ' and t contains key %}{% assign jn = jn | plus: 1 %}<li>{{ t | remove_first: '1. ' | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>{% endif %}{% endfor %}{% endcapture %}
-      {% capture plist %}{% for l in preprint_lines %}{% assign t = l | strip %}{% assign head = t | slice: 0, 3 %}{% if head == '1. ' and t contains key %}{% assign pn = pn | plus: 1 %}<li>{{ t | remove_first: '1. ' | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>{% endif %}{% endfor %}{% endcapture %}
       <div class="member-row">
         <img src="{{ m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy">
         <div class="member-info">
@@ -47,12 +43,7 @@ permalink: /team/current-members/
           {% if m.years %}<div class="years">{{ m.years }}</div>{% endif %}
           {% if m.email %}<div class="contact">Contact: <a href="mailto:{{ m.email }}">Email</a></div>{% endif %}
         </div>
-        {% if jn > 0 or pn > 0 %}
-        <div class="member-pubs">
-          {% if jn > 0 %}<ol>{{ jlist }}</ol>{% endif %}
-          {% if pn > 0 %}<p class="member-pubs-label">Preprints</p><ol>{{ plist }}</ol>{% endif %}
-        </div>
-        {% endif %}
+        {% include member-pubs.html name=m.name %}
       </div>
       {% endfor %}
     </div>

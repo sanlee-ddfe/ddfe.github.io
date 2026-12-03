@@ -1,0 +1,16 @@
+{% comment %}
+  Papers of one lab member, taken from publications.md.
+  Usage: {% include member-pubs.html name=m.name %}
+  The calling page must define journal_lines and preprint_lines first (see current-members.html).
+  A paper is listed when its line in publications.md contains the name in bold, e.g. **Jiwon Kang**.
+{% endcomment %}
+{% assign key = '**' | append: include.name | append: '**' %}
+{% assign jn = 0 %}{% assign pn = 0 %}
+{% capture jlist %}{% for l in journal_lines %}{% assign t = l | strip %}{% assign head = t | slice: 0, 3 %}{% if head == '1. ' and t contains key %}{% assign jn = jn | plus: 1 %}<li>{{ t | remove_first: '1. ' | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>{% endif %}{% endfor %}{% endcapture %}
+{% capture plist %}{% for l in preprint_lines %}{% assign t = l | strip %}{% assign head = t | slice: 0, 3 %}{% if head == '1. ' and t contains key %}{% assign pn = pn | plus: 1 %}<li>{{ t | remove_first: '1. ' | markdownify | remove: '<p>' | remove: '</p>' | strip }}</li>{% endif %}{% endfor %}{% endcapture %}
+{% if jn > 0 or pn > 0 %}
+<div class="member-pubs">
+  {% if jn > 0 %}<ol>{{ jlist }}</ol>{% endif %}
+  {% if pn > 0 %}<p class="member-pubs-label">Preprints</p><ol>{{ plist }}</ol>{% endif %}
+</div>
+{% endif %}
