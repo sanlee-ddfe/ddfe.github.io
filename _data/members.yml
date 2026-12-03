@@ -46,18 +46,18 @@ groups:
         photo: /assets/images/members/jaewon-jang.jpg
         email: poroparo5624@gmail.com
         scholar: https://scholar.google.com/citations?user=GenfJfUAAAAJ&hl=en
-      - name: Hojin Lee
-        name_ko: 이호진
-        years: "M.S. 2026–"
-        photo: /assets/images/members/hojin-lee.jpg
-        email: djdg8972@inha.edu
-        scholar: https://scholar.google.com/citations?user=ZYXtXScAAAAJ&hl=en
       - name: Minhyeok Oh
         name_ko: 오민혁
         years: "M.S. 2026–"
         photo: /assets/images/members/minhyeok-oh.jpg
         email: omh9675@inha.edu
         scholar: https://scholar.google.com/citations?user=ixAYdPQAAAAJ&hl=en
+      - name: Hojin Lee
+        name_ko: 이호진
+        years: "M.S. 2026–"
+        photo: /assets/images/members/hojin-lee.jpg
+        email: djdg8972@inha.edu
+        scholar: https://scholar.google.com/citations?user=ZYXtXScAAAAJ&hl=en
       - name: Jongmin Son
         name_ko: 손종민
         years: "M.S. 2026–"
