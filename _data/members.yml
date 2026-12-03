@@ -2,6 +2,9 @@
 # Current members
 # To add a member: put a photo in /assets/images/members/ and add an entry.
 # Photos display best in portrait (3:4) ratio.
+# Groups with "papers: true" list each member's papers next to the photo.
+# The list is built automatically from publications.md: every entry where the
+# member's name appears in bold (e.g. **Jiwon Kang**) is shown. Nothing to edit here.
 # ------------------------------------------------------------
 
 pi:
@@ -24,23 +27,25 @@ pi:
 
 groups:
   - title: PhD Students
+    papers: true
     members:
-      - name: Ji Won Kang
+      - name: Jiwon Kang
         name_ko: 강지원
         photo: /assets/images/members/jiwon-kang.jpg
         email: kgw1704@inha.edu
 
   - title: Master Students
+    papers: true
     members:
       - name: Jaewon Jang
         name_ko: 장재원
         photo: /assets/images/members/jaewon-jang.jpg
         email: poroparo5624@gmail.com
-      - name: Ho Jin Lee
+      - name: Hojin Lee
         name_ko: 이호진
         photo: /assets/images/members/hojin-lee.jpg
         email: djdg8972@inha.edu
-      - name: Min Hyeok Oh
+      - name: Minhyeok Oh
         name_ko: 오민혁
         photo: /assets/images/members/minhyeok-oh.jpg
         email: omh9675@inha.edu

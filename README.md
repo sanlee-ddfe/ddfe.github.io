@@ -31,7 +31,7 @@ GitHub Pages 에서 Jekyll 로 자동 빌드됩니다. 별도 빌드 과정 없�
 | 졸업생 | `_data/alumni.yml` |
 | 연구과제 | `_data/projects.yml` |
 | 유튜브 영상 | `_data/videos.yml` |
-| 논문 목록 | `publications.md` |
+| 논문 목록 (학생별 논문 목록·편수도 여기서 자동 생성) | `publications.md` |
 | 상단 메뉴 | `_data/navigation.yml` |
 | 이메일·주소 (footer) | `_config.yml` |
 | 홈 소개 문구 | `index.html` |
