@@ -192,6 +192,7 @@ h3 { font-size: 1.15rem; margin: 0 0 .4rem; }
 .member-info .name { font-weight: 700; color: var(--heading); font-size: 1.15rem; }
 .member-info .name-ko { color: var(--muted); }
 .member-info .contact { font-size: .9rem; }
+.member .years, .member-info .years { font-size: .9rem; color: var(--text); }
 .member-pubs { grid-area: pubs; margin-top: .9rem; font-size: .88rem; line-height: 1.5; }
 .member-pubs ol { margin: 0; padding-left: 1.3rem; }
 .member-pubs li { margin-bottom: .45rem; }

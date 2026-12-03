@@ -44,6 +44,7 @@ permalink: /team/current-members/
         <div class="member-info">
           <div class="name">{{ m.name }}</div>
           {% if m.name_ko %}<div class="name-ko">{{ m.name_ko }}</div>{% endif %}
+          {% if m.years %}<div class="years">{{ m.years }}</div>{% endif %}
           {% if m.email %}<div class="contact">Contact: <a href="mailto:{{ m.email }}">Email</a></div>{% endif %}
         </div>
         {% if jn > 0 or pn > 0 %}
@@ -62,6 +63,7 @@ permalink: /team/current-members/
         <img src="{{ m.photo | relative_url }}" alt="{{ m.name }}" loading="lazy">
         <div class="name">{{ m.name }}</div>
         {% if m.name_ko %}<div class="name-ko">{{ m.name_ko }}</div>{% endif %}
+        {% if m.years %}<div class="years">{{ m.years }}</div>{% endif %}
         {% if m.email %}<div class="contact">Contact: <a href="mailto:{{ m.email }}">Email</a></div>{% endif %}
       </div>
       {% endfor %}

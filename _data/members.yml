@@ -2,6 +2,7 @@
 # Current members
 # To add a member: put a photo in /assets/images/members/ and add an entry.
 # Photos display best in portrait (3:4) ratio.
+# years: shown under the name, e.g. "M.S. 2026–" (en dash).
 # Groups with "papers: true" list each member's papers next to the photo.
 # The list is built automatically from publications.md: every entry where the
 # member's name appears in bold (e.g. **Jiwon Kang**) is shown. Nothing to edit here.
@@ -31,6 +32,7 @@ groups:
     members:
       - name: Jiwon Kang
         name_ko: 강지원
+        years: "M.S. 2024–2026 · Ph.D. 2026–"
         photo: /assets/images/members/jiwon-kang.jpg
         email: kgw1704@inha.edu
 
@@ -39,22 +41,27 @@ groups:
     members:
       - name: Jaewon Jang
         name_ko: 장재원
+        years: "M.S. 2025–"
         photo: /assets/images/members/jaewon-jang.jpg
         email: poroparo5624@gmail.com
       - name: Hojin Lee
         name_ko: 이호진
+        years: "M.S. 2026–"
         photo: /assets/images/members/hojin-lee.jpg
         email: djdg8972@inha.edu
       - name: Minhyeok Oh
         name_ko: 오민혁
+        years: "M.S. 2026–"
         photo: /assets/images/members/minhyeok-oh.jpg
         email: omh9675@inha.edu
       - name: Jongmin Son
         name_ko: 손종민
+        years: "M.S. 2026–"
         photo: /assets/images/members/jongmin-son.jpg
         email: sonjm6041@inha.edu
       - name: Jinsu Choi
         name_ko: 최진수
+        years: "M.S. 2026–"
         photo: /assets/images/members/jinsu-choi.jpg
         email: amdkaos@inha.edu
 
