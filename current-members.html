@@ -42,6 +42,7 @@ permalink: /team/current-members/
           {% if m.name_ko %}<div class="name-ko">{{ m.name_ko }}</div>{% endif %}
           {% if m.years %}<div class="years">{{ m.years }}</div>{% endif %}
           {% if m.email %}<div class="contact">Contact: <a href="mailto:{{ m.email }}">Email</a></div>{% endif %}
+          {% if m.scholar %}<div class="contact">Google scholar: <a href="{{ m.scholar }}">Link</a></div>{% endif %}
         </div>
         {% include member-pubs.html name=m.name %}
       </div>
