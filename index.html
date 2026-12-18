@@ -9,8 +9,7 @@ hero_title: Data-Driven Fluid Engineering Lab.
   <div class="container welcome">
     <div>
       <h2>Welcome to DDFE!</h2>
-      <p class="lead">Welcome to the <strong>Data-driven Fluid Engineering Lab (DDFE)</strong>.</p>
-      <p>We develop AI-driven frameworks that <strong>accelerate the analysis and design of fluid engineering systems</strong>, covering turbulence over rough surfaces, semiconductor process foundation models, quantum-inspired (QI) AI, marine system design optimization, underground parking ventilation, and urban flow prediction and control, with an emphasis on data-driven and explainable modeling of complex multiscale phenomena.</p>
+      <p class="lead">At the <strong>Data-Driven Fluid Engineering Lab (DDFE)</strong>, we develop AI to <strong>accelerate the analysis and design of fluid engineering systems</strong> — from semiconductor processes and small modular reactors to ventilation, marine and urban flows.</p>
     </div>
     {% include video.html video=site.data.videos.intro %}
   </div>
@@ -20,7 +19,7 @@ hero_title: Data-Driven Fluid Engineering Lab.
   <div class="container">
     <div class="section-head">
       <h2>Research Areas</h2>
-      <a class="more-link" href="{{ '/research/' | relative_url }}">Click for more research</a>
+      <a class="more-link" href="{{ '/research/' | relative_url }}">More research</a>
     </div>
     {% include research-areas.html %}
   </div>
@@ -30,7 +29,7 @@ hero_title: Data-Driven Fluid Engineering Lab.
   <div class="container">
     <div class="section-head">
       <h2>Recent Videos</h2>
-      <a class="more-link" href="{{ '/videos/' | relative_url }}">Click for more videos</a>
+      <a class="more-link" href="{{ '/videos/' | relative_url }}">More videos</a>
     </div>
     <div class="video-grid three">
       {% assign featured = site.data.videos.list | where_exp: "v", "v.featured" %}
@@ -45,7 +44,7 @@ hero_title: Data-Driven Fluid Engineering Lab.
   <div class="container">
     <div class="section-head">
       <h2>Recent News</h2>
-      <a class="more-link" href="{{ '/news/' | relative_url }}">Click for more News</a>
+      <a class="more-link" href="{{ '/news/' | relative_url }}">More news</a>
     </div>
     <div class="news-list">
       {% for n in site.data.news limit: 5 %}

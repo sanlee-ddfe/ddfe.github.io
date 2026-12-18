@@ -6,7 +6,7 @@ permalink: /contact-us/
 <section class="content prose" markdown="1">
 <div class="container" markdown="1">
 
-Contact us if you have questions, suggestions for potential collaborations, or inquiry about open positions.
+For collaborations, questions or open positions:
 
 **E-mail:** [sangseunglee@inha.ac.kr](mailto:sangseunglee@inha.ac.kr)
 

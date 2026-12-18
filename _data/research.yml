@@ -15,7 +15,7 @@
 #       partners (one line)
 # ------------------------------------------------------------
 
-intro: We accelerate the analysis and design of fluid engineering systems with AI — turning expensive flow problems into fast, reliable predictions.
+intro: We use AI to accelerate the analysis and design of fluid engineering systems.
 
 keywords:
   - Accelerated analysis & design of fluid engineering systems
@@ -34,7 +34,7 @@ keywords:
 areas:
   - id: simulation
     title: Data-Driven Fluid Simulation Acceleration
-    summary: AI that makes fluid simulation faster — neural operators, quantum-inspired AI (QI) and deep-learning adaptive mesh refinement (AMR), toward rapid thermal-hydraulic analysis of small modular reactors (SMR).
+    summary: Faster fluid simulation with neural operators, quantum-inspired AI (QI) and deep-learning adaptive mesh refinement (AMR), toward rapid thermal-hydraulic analysis of small modular reactors (SMR).
     topics:
       - Neural operators
       - Quantum-inspired AI (QI)
@@ -53,7 +53,7 @@ areas:
         url: https://doi.org/10.1016/j.ress.2026.113783
     themes:
       - title: Physics AI & Neural Operators
-        impact: Neural networks that learn flow physics — from deep-learning prediction of vortex shedding to physics-informed networks and neural operators.
+        impact: Neural networks that learn flow physics, from vortex-shedding prediction to physics-informed networks and neural operators.
         highlights:
           - label: J. Fluid Mech. 2019 · Top-10 most cited in JFM
             url: https://doi.org/10.1017/jfm.2019.700
@@ -70,7 +70,7 @@ areas:
         partners: National Research Foundation of Korea (NRF)
 
       - title: AI-Driven Adaptive Mesh Refinement for SMR
-        impact: Deep-learning adaptive mesh refinement (AMR) that puts resolution where the simulation needs it — toward fast, accurate thermal-hydraulic analysis of small modular reactors (SMR).
+        impact: Deep-learning AMR that puts resolution where the simulation needs it, toward fast thermal-hydraulic analysis of SMR.
         highlights:
           - label: J. Comput. Phys. 2027
             url: https://doi.org/10.1016/j.jcp.2026.115596
@@ -79,7 +79,7 @@ areas:
 
   - id: optimization
     title: Data-Driven Fluid System Optimization
-    summary: AI surrogates and Bayesian optimization for engineering systems — semiconductor processes, marine structures and ventilation systems — and digital twins of real systems.
+    summary: AI surrogates, Bayesian optimization and digital twins for semiconductor processes, marine structures and ventilation systems.
     topics:
       - Design optimization
       - Ventilation systems
@@ -99,7 +99,7 @@ areas:
         url: https://www.sciencedirect.com/science/article/pii/S0735193325004816
     themes:
       - title: AI for Semiconductor Processes
-        impact: Physics-aware AI surrogates and multiscale CFD for CVD, ALD and wafer bonding — accurate even with scarce process data.
+        impact: Physics-aware AI surrogates and multiscale CFD for CVD, ALD and wafer bonding, accurate even with scarce process data.
         highlights:
           - label: Eng. Appl. Artif. Intell. 2026
           - label: Adv. Eng. Softw. 2026
@@ -107,20 +107,20 @@ areas:
         partners: Samsung Electronics (3 projects)
 
       - title: Marine System Design Optimization
-        impact: AI-accelerated design optimization of marine systems such as current deflecting walls (CDW), together with ocean engineering researchers.
+        impact: AI-accelerated design optimization of marine systems such as current deflecting walls (CDW).
         highlights:
           - label: Marine Space and Resource Utilization Research (2026–2027)
         partners: Korea Institute of Marine Science & Technology Promotion (KIMST)
 
       - title: Underground Parking Ventilation
-        impact: Edge-AI ventilation and smoke control for underground parking lots — optimizing jet fans and tracing pollutant sources in real time.
+        impact: "Edge-AI ventilation and smoke control for underground parking lots: jet-fan optimization and real-time pollutant source tracking."
         highlights:
           - label: KSCFE 2026 · Bayesian optimization of jet fan speeds
           - label: KSCFE 2026 · Pollutant source tracking with source-to-sensor operators
         partners: Ministry of SMEs and Startups, NBCore Co., Ltd.
 
       - title: Digital Twins
-        impact: AI-assisted digital twins of real systems — Korea's lunar orbiter, the human airway, and industrial processes.
+        impact: AI-assisted digital twins of Korea's lunar orbiter, the human airway and industrial processes.
         highlights:
           - label: Int. Commun. Heat Mass Transf. 2025
             url: https://www.sciencedirect.com/science/article/pii/S0735193325004816
@@ -132,7 +132,7 @@ areas:
 
   - id: discovery
     title: Data-Driven Fluid Physics Discovery
-    summary: Explainable AI that extracts physics from flow data — which roughness features cause turbulent drag, and what makes wind and urban flows predictable.
+    summary: Explainable AI that finds physics in flow data — which roughness features cause drag, and what makes wind and urban flows predictable.
     topics:
       - Explainable AI
       - Rough-wall turbulence
@@ -150,7 +150,7 @@ areas:
         url: https://arxiv.org/abs/2304.01545
     themes:
       - title: Turbulence over Rough Surfaces
-        impact: Predicting drag directly from surface topography — and explaining which roughness features cause it.
+        impact: Predicting drag from surface topography and explaining which roughness features cause it.
         highlights:
           - label: J. Fluid Mech. 2022
             url: https://arxiv.org/abs/2106.05995
