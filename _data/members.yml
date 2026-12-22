@@ -70,6 +70,10 @@ groups:
         years: "M.S. 2026–"
         photo: /assets/images/members/jinsu-choi.jpg
         email: amdkaos@inha.edu
+      - name: Myeonggyo Seo
+        name_ko: 서명교
+        photo: /assets/images/members/myeonggyo-seo.jpg
+        email: smkyo02@inha.edu
 
   - title: Undergraduate Research Assistant
     members:
@@ -79,9 +83,6 @@ groups:
       - name: Yeonseul Noh
         name_ko: 노연슬
         photo: /assets/images/members/yeonseul-noh.jpg
-      - name: Myeonggyo Seo
-        name_ko: 서명교
-        photo: /assets/images/members/myeonggyo-seo.jpg
       - name: Bugeon Cha
         name_ko: 차부건
         photo: /assets/images/members/bugeon-cha.jpg
